@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html>
-    <head>This is the provider page</head>
-    <script>
+    <!-- <head>This is the provider page</head> -->
+    <body>
+        <div id="slot-list"></div>
+
+        <script>
             async function loadSlots() {
-                const response = await fetch("api/slots");
+                const response = await fetch("/api/slots");
                 const data = await response.json();
 
                 console.log(data);
@@ -28,4 +31,6 @@
 
             loadSlots();
         </script>
+
+    </body>
 </html>

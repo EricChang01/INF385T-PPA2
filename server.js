@@ -42,6 +42,7 @@ const server = http.createServer((req, res) => {
     res.end(JSON.stringify(slots));
     return;
   } 
+  
   let filePath = "./public/index.html";
 
   // Routing Logic
