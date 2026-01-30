@@ -35,6 +35,13 @@ const slots = [
 ];
 
 const server = http.createServer((req, res) => {
+  console.log("Request:", req.method, req.url);
+
+  if (req.url === "/api/slots" && req.method === "GET") {
+    res.writeHead(200, { "Content-Type": "application/json" });
+    res.end(JSON.stringify(slots));
+    return;
+  } 
   let filePath = "./public/index.html";
 
   // Routing Logic
